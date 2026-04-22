@@ -1,0 +1,197 @@
+/* --- 1. Global Resets --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* --- 2. Layout Structure: Section > Container > Child --- */
+
+.section-wrapper {
+    padding: 80px 0;
+}
+
+.alt-bg {
+    background-color: #f4f7f6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- 3. Header & Nav Child Components --- */
+.header-wrapper {
+    /* background: linear-gradient(rgba(44, 62, 80, 0.9), rgba(44, 62, 80, 0.9)), url('../image/hero-bg.jpg') no-repeat center center/cover; */
+    color: white;
+    min-height: 80vh;
+}
+.hero-child{
+    background: url(../image/fotis-fotopoulos-LJ9KY8pIH3E-unsplash.jpg)no-repeat;
+    background-position: center;
+    min-height: 70vh;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.logo img {
+    height: 50px;
+    border-radius: 5px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin-left: 25px;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #3498db;
+}
+
+.hero-child {
+    text-align: center;
+    padding-top: 100px;
+}
+
+.hero-child h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+/* --- 4. About & Image Child Components --- */
+.child-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.child-content-flex {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.text-box {
+    flex: 1;
+    min-width: 300px;
+}
+
+.image-box {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 20px; /* Modern rounded corners */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    border: 5px solid white;
+}
+
+/* --- 5. Skills & Project Children --- */
+.child-skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skill-tag {
+    background: #3498db;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 50px;
+    font-weight: 500;
+}
+
+.project-grid-child {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+/* --- 6. Form & Buttons --- */
+.contact-form-child {
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+}
+
+input, textarea {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-family: inherit;
+}
+
+.btn-main {
+    background: #3498db;
+    color: white;
+    padding: 15px 40px;
+    text-decoration: none;
+    border-radius: 8px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* --- 7. Footer --- */
+.footer-wrapper {
+    background: #2c3e50;
+    color: white;
+    padding: 40px 0;
+}
+
+.footer-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hero-child h1 { font-size: 2.2rem; }
+    .child-content-flex { text-align: center; }
+}
